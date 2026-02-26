@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form - Queens Nursery and Primary School Kitebi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="form-style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>QUEENS NURSERY AND PRIMARY SCHOOL KITEBI</h1>
+            <h2>REGISTRATION FORM</h2>
+        </header>
+
+        <form id="registration_form" action="mailto:ssignin256@gmail.com" method="POST" enctype="text/plain">
+            <div class="form-section">
+                <div class="row">
+                    <div class="input-group" style="flex: 3;">
+                        <label>1. Name of the pupil</label>
+                        <input type="text" name="Pupil_Name" required
+                            oninput="this.value = this.value.toUpperCase(); toggleSubmit()">
+                    </div>
+                    <div class="input-group">
+                        <label>Sex</label>
+                        <select name="Sex" required onchange="toggleSubmit()">
+                            <option value="" disabled selected>SEX</option>
+                            <option value="MALE">MALE</option>
+                            <option value="FEMALE">FEMALE</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label>2. Date of birth</label>
+                        <input type="date" name="DOB" required onchange="toggleSubmit()">
+                    </div>
+                    <div class="input-group">
+                        <label>3. Nationality</label>
+                        <select name="Nationality" required onchange="toggleSubmit()">
+                            <option value="" disabled selected>NATIONALITY</option>
+                            <option value="UGANDAN">UGANDAN</option>
+                            <option value="KENYAN">KENYAN</option>
+                            <option value="SUDANESE">SUDANESE</option>
+                            <option value="RWANDESE">RWANDESE</option>
+                            <option value="TANZANIAN">TANZANIAN</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label>4. Denomination/Religion</label>
+                        <input type="text" name="Religion" oninput="this.value = this.value.toUpperCase()">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label>5. Former school</label>
+                        <input type="text" name="Former_School" oninput="this.value = this.value.toUpperCase()">
+                    </div>
+                    <div class="input-group">
+                        <label>6. Class applied for</label>
+                        <select name="Class_Applied_For" required onchange="toggleSubmit()">
+                            <option value="" disabled selected>CLASS</option>
+                            <option value="KG1">KG1</option>
+                            <option value="KG2">KG2</option>
+                            <option value="KG3">KG3</option>
+                            <option value="P1">P1</option>
+                            <option value="P2">P2</option>
+                            <option value="P3">P3</option>
+                            <option value="P4">P4</option>
+                            <option value="P5">P5</option>
+                            <option value="P6">P6</option>
+                            <option value="P7">P7</option>
+                        </select>
+                    </div>
+                </div>
+
+                <h3>7. Parent's/guardian's data:</h3>
+                <div class="row">
+                    <div class="input-group">
+                        <label>a) Name</label>
+                        <input type="text" name="Parent_Name" required
+                            oninput="this.value = this.value.toUpperCase(); toggleSubmit()">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="input-group">
+                        <label>b) Place of work</label>
+                        <input type="text" name="Parent_Workplace" oninput="this.value = this.value.toUpperCase()">
+                    </div>
+                    <div class="input-group">
+                        <label>Occupation</label>
+                        <input type="text" name="Parent_Occupation" oninput="this.value = this.value.toUpperCase()">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="input-group">
+                        <label>c) Home location (zone)</label>
+                        <input type="text" name="Home_Location" oninput="this.value = this.value.toUpperCase()">
+                    </div>
+                </div>
+
+                <h3>d) Parent's telephone contact:</h3>
+                <div class="row">
+                    <div class="input-group">
+                        <label>(i) NIN</label>
+                        <input type="text" name="NIN" required
+                            oninput="this.value = this.value.toUpperCase(); toggleSubmit()">
+                    </div>
+                    <div class="input-group">
+                        <label>(ii) Mobile</label>
+                        <input type="text" name="Mobile_Contact" required
+                            oninput="this.value = this.value.toUpperCase(); toggleSubmit()">
+                    </div>
+                </div>
+
+                <h3>e) Next of kin (state clearly):</h3>
+                <div class="row">
+                    <div class="input-group">
+                        <label>(iii) Name</label>
+                        <input type="text" name="NOK_Name" oninput="this.value = this.value.toUpperCase()">
+                    </div>
+                    <div class="input-group">
+                        <label>(iv) Place of work</label>
+                        <input type="text" name="NOK_Workplace" oninput="this.value = this.value.toUpperCase()">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="input-group">
+                        <label>(v) Place of residence</label>
+                        <input type="text" name="NOK_Residence" oninput="this.value = this.value.toUpperCase()">
+                    </div>
+                    <div class="input-group">
+                        <label>(vi) Telephone</label>
+                        <input type="text" name="NOK_Telephone" oninput="this.value = this.value.toUpperCase()">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label>8. Do you have health or dietary problem? If yes specify:</label>
+                        <textarea name="Health_Issues" rows="2"
+                            oninput="this.value = this.value.toUpperCase()"></textarea>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label>9. Any other useful information:</label>
+                        <textarea name="Other_Info" rows="2" oninput="this.value = this.value.toUpperCase()"></textarea>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label>10. Any brothers/sisters in the school:</label>
+                        <input type="text" name="Siblings_In_School" oninput="this.value = this.value.toUpperCase()">
+                    </div>
+                </div>
+            </div>
+
+            <div class="declaration-container">
+                <input type="checkbox" id="agree_checkbox" onchange="toggleSubmit()">
+                <div class="declaration">
+                    <strong>DECLARATION:</strong><br>
+                    I certify that the information hereon is true, and I am willing to fulfill all the school
+                    requirements, regulations and abide by any changes for the welfare of the child and the school.
+                </div>
+            </div>
+
+            <button type="submit" id="submit_btn" disabled>SUBMIT REGISTRATION</button>
+        </form>
+
+        <section class="contact-menu">
+            <h4>Contact Us</h4>
+            <div class="contact-links">
+                <a href="mailto:ssignin256@gmail.com" class="contact-item">
+                    <span>📧 ssignin256@gmail.com</span>
+                </a>
+                <a href="tel:+25608988116" class="contact-item">
+                    <span>📞 +256 08988116 (Call Us)</span>
+                </a>
+                <a href="../index.html" class="contact-item">
+                    <span>🏠 Back to Home</span>
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <script src="form-script.js"></script>
+</body>
+
+</html>

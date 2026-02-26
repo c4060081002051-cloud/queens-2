@@ -1,0 +1,264 @@
+/* Registration Form Styles */
+:root {
+    --primary: #1e3a8a;
+    --primary-light: #2563eb;
+    --accent: #f97316;
+    --accent-hover: #ea580c;
+    --text: #1e293b;
+    --bg: #f8fafc;
+    --white: #ffffff;
+    --glass: rgba(255, 255, 255, 0.9);
+    --font-main: 'Outfit', sans-serif;
+    --shadow: 0 10px 15px -10px rgba(0, 0, 0, 0.1), 0 4px 6px -5px rgba(0, 0, 0, 0.05);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-main);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0f172a;
+    /* Dark base for JS background */
+    overflow-x: hidden;
+    padding: 2rem 1rem;
+}
+
+#bg-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.container {
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    max-width: 800px;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    position: relative;
+    z-index: 1;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid var(--primary);
+    padding-bottom: 1.5rem;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: var(--primary);
+    margin: 0;
+    font-weight: 800;
+}
+
+header h2 {
+    font-size: 1.2rem;
+    color: var(--accent);
+    margin: 0.5rem 0 0;
+    letter-spacing: 2px;
+}
+
+.form-section h3 {
+    color: var(--primary);
+    border-left: 4px solid var(--accent);
+    padding-left: 10px;
+    margin: 2rem 0 1rem;
+    font-size: 1.1rem;
+}
+
+.row {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 1.2rem;
+    flex-wrap: wrap;
+}
+
+.input-group {
+    flex: 1;
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--text);
+}
+
+input[type="text"],
+input[type="date"],
+input[type="email"],
+select,
+textarea {
+    text-transform: uppercase;
+    padding: 0.8rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    background: white;
+}
+
+.declaration-container {
+    background: #f1f5f9;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.declaration {
+    font-size: 0.85rem;
+    color: #475569;
+}
+
+#submit_btn {
+    margin-top: 2rem;
+    padding: 1rem 3rem;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#submit_btn:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+#submit_btn:not(:disabled):hover {
+    background: var(--primary-light);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(30, 58, 138, 0.3);
+}
+
+/* Contact Us Section */
+.contact-menu {
+    margin-top: 3rem;
+    text-align: center;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 2rem;
+}
+
+.contact-menu h4 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.contact-item:hover {
+    color: var(--accent);
+}
+
+.contact-item i {
+    font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 2rem 1.5rem;
+        border-radius: 0;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    header h2 {
+        font-size: 1rem;
+    }
+
+    .form-section h3 {
+        font-size: 1rem;
+    }
+
+    .input-group {
+        min-width: 100%;
+    }
+
+    .contact-links {
+        gap: 1rem;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 1.5rem 1rem;
+    }
+
+    header h1 {
+        font-size: 1.3rem;
+    }
+
+    .declaration-container {
+        padding: 1rem;
+        font-size: 0.8rem;
+    }
+
+    #submit_btn {
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 1.5rem;
+    }
+
+    .row {
+        gap: 1rem;
+    }
+}
